@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment configurations (API keys, secrets)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.development
+.env.production
+.env.staging
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv/
+
+# Vector Store / Database Caches
+chroma_db/
+
+# SEC Filing Caches and Manifests
+data/filings/
+data/xbrl/
+data/filing_manifest.json
+
+# Pre-computed Financial Reports
+financial_data/
+
+# Evaluation outputs
+eval_results/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
